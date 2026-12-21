@@ -1,26 +1,26 @@
 class Kelp < Formula
   desc "Many namespaces. One command. Bulk Kubernetes namespace management built on Helm"
   homepage "https://github.com/kelp-k8s/kelp"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/kelp-k8s/kelp/releases/download/v#{version}/kelp-darwin-arm64.tar.gz"
-      sha256 "ca607cd26a84ca41256437e6ccd656061ccddced02ff427250b39acff2f37873"
+      sha256 "6160e6610e576fa833f77b294452090e21af3196ecb386e1d97b5cbdeb059f30"
     else
       url "https://github.com/kelp-k8s/kelp/releases/download/v#{version}/kelp-darwin-amd64.tar.gz"
-      sha256 "da8f85dc033fba33bf82e081775a169b3e35de6c31de158a16e72d4daa01b793"
+      sha256 "29efb0991d1ce0558e541b8a587941ce0fc7650b891f5ee72c414067e25c4c54"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/kelp-k8s/kelp/releases/download/v#{version}/kelp-linux-arm64.tar.gz"
-      sha256 "bb74616b1eea8ef3570c2d4323f34637ec62037cd04c1c3b5c99f5900f931eae"
+      sha256 "1162917b813b2f04e17ec2887fbce1c8f43568c6fa4272e07c6864bb44c0ba09"
     else
       url "https://github.com/kelp-k8s/kelp/releases/download/v#{version}/kelp-linux-amd64.tar.gz"
-      sha256 "36efd0ab28e1e2bf25d3340135b8578bff6a5afb5dce06d114b2a54768043e48"
+      sha256 "04bb732dfb484d2f1d9e7bfcf5c1cf0cf766309efc4e5563d7d20ec9bf076fbc"
     end
   end
 
